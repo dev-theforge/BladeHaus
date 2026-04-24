@@ -1,0 +1,241 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>BLADEHAUS — Premium Barbershop</title>
+<link href="https://fonts.googleapis.com/css2?family=Bebas+Neue&family=Barlow:ital,wght@0,300;0,400;0,600;1,300;1,600&display=swap" rel="stylesheet">
+<link rel="stylesheet" href="styles.css">
+</head>
+<body>
+
+<!-- Custom Cursor -->
+<div class="cursor" id="cursor"></div>
+<div class="cursor-ring" id="cursorRing"></div>
+
+<!-- Marquee -->
+<div class="marquee-wrap">
+  <div class="marquee-track">
+    <span class="marquee-item">FRESH CUTS <span class="marquee-dot">✦</span></span>
+    <span class="marquee-item">PREMIUM GROOMING <span class="marquee-dot">✦</span></span>
+    <span class="marquee-item">BLADEHAUS BARBERS <span class="marquee-dot">✦</span></span>
+    <span class="marquee-item">EST. 2014 <span class="marquee-dot">✦</span></span>
+    <span class="marquee-item">BOOK YOUR SEAT <span class="marquee-dot">✦</span></span>
+    <span class="marquee-item">FRESH CUTS <span class="marquee-dot">✦</span></span>
+    <span class="marquee-item">PREMIUM GROOMING <span class="marquee-dot">✦</span></span>
+    <span class="marquee-item">BLADEHAUS BARBERS <span class="marquee-dot">✦</span></span>
+    <span class="marquee-item">EST. 2014 <span class="marquee-dot">✦</span></span>
+    <span class="marquee-item">BOOK YOUR SEAT <span class="marquee-dot">✦</span></span>
+  </div>
+</div>
+
+<!-- Nav -->
+<nav>
+  <a href="#" class="nav-logo">BLADE<span>HAUS</span></a>
+  <ul class="nav-links">
+    <li><a href="#services">Services</a></li>
+    <li><a href="#team">Our Barbers</a></li>
+    <li><a href="#work">Our Work</a></li>
+    <li><a href="#info">Find Us</a></li>
+  </ul>
+  <a href="#book" class="nav-book">Book Now</a>
+</nav>
+
+<!-- Hero -->
+<section class="hero">
+  <div class="hero-left">
+    <div class="hero-tag">Premium Barbershop · Est. 2014</div>
+    <h1 class="hero-title">
+      SHARP<br>
+      <span class="outline">CUTS.</span><br>
+      <span class="red">REAL</span><br>
+      CRAFT.
+    </h1>
+    <p class="hero-desc">
+      Walk in looking good. Walk out looking unstoppable. 
+      Precision cuts, hot towel shaves, and grooming that makes you feel like you own the room.
+    </p>
+    <div class="hero-actions">
+      <a href="#book" class="btn-primary">Book a Cut</a>
+      <a href="#work" class="btn-ghost">See Our Work</a>
+    </div>
+  </div>
+  <div class="hero-right">
+    <img src="images/services 1.jpg" alt="Barber at work">
+  </div>
+  <div class="hero-bg-text">BH</div>
+  <div class="hero-stats">
+    <div>
+      <div class="stat-num">10+</div>
+      <div class="stat-label">Years Open</div>
+    </div>
+    <div>
+      <div class="stat-num">4.9</div>
+      <div class="stat-label">Star Rating</div>
+    </div>
+    <div>
+      <div class="stat-num">8K+</div>
+      <div class="stat-label">Happy Clients</div>
+    </div>
+  </div>
+</section>
+
+<!-- Services -->
+<section class="services" id="services">
+  <div class="services-header">
+    <div class="reveal-left">
+      <p class="section-eyebrow">What We Do</p>
+      <h2 class="section-title">OUR<br><span class="outline">SERVICES</span></h2>
+    </div>
+    <a href="#book" class="btn-ghost" style="opacity:0.5">See full menu →</a>
+  </div>
+  <div class="services-grid">
+    <div class="service-card reveal">
+      <div class="service-num">01</div>
+      <div class="service-name">Classic Cut</div>
+      <p class="service-desc">Scissor or clipper cut with precision fade and styling. The cornerstone of any great barbershop.</p>
+      <div class="service-price">$35 <span>/ 45 min</span></div>
+    </div>
+    <div class="service-card reveal">
+      <div class="service-num">02</div>
+      <div class="service-name">Hot Towel Shave</div>
+      <p class="service-desc">Traditional straight-razor shave with hot towel prep, shave cream, and post-shave balm.</p>
+      <div class="service-price">$45 <span>/ 40 min</span></div>
+    </div>
+    <div class="service-card reveal">
+      <div class="service-num">03</div>
+      <div class="service-name">Cut & Beard</div>
+      <p class="service-desc">Full haircut combined with beard trim and shape. Leave looking completely polished.</p>
+      <div class="service-price">$60 <span>/ 75 min</span></div>
+    </div>
+    <div class="service-card reveal">
+      <div class="service-num">04</div>
+      <div class="service-name">The Works</div>
+      <p class="service-desc">Cut, hot towel shave, beard groom, scalp massage, and styling. Our premium experience.</p>
+      <div class="service-price">$90 <span>/ 90 min</span></div>
+    </div>
+  </div>
+</section>
+
+<!-- Barbers -->
+<section class="barbers" id="team">
+  <div class="barbers-header reveal">
+    <p class="section-eyebrow">The Crew</p>
+    <h2 class="section-title">MEET THE<br><span class="outline">BARBERS</span></h2>
+  </div>
+  <div class="barbers-grid">
+    <div class="barber-card reveal">
+      <img src="images/baber 1.jpg" alt="Marcus J.">
+      <div class="barber-overlay">
+        <p class="barber-specialty">Fades & Tapers</p>
+        <h3 class="barber-name">Marcus J.</h3>
+        <p class="barber-exp">12 years experience</p>
+        <a href="#book" class="barber-book">Book Marcus</a>
+      </div>
+    </div>
+    <div class="barber-card reveal">
+      <img src="images/baber 2.jpg" alt="Deon R.">
+      <div class="barber-overlay">
+        <p class="barber-specialty">Designs & Lineups</p>
+        <h3 class="barber-name">Deon R.</h3>
+        <p class="barber-exp">8 years experience</p>
+        <a href="#book" class="barber-book">Book Deon</a>
+      </div>
+    </div>
+    <div class="barber-card reveal">
+      <img src="images/baber 3.jpg" alt="Carlos M.">
+      <div class="barber-overlay">
+        <p class="barber-specialty">Classic & Scissor Cuts</p>
+        <h3 class="barber-name">Carlos M.</h3>
+        <p class="barber-exp">15 years experience</p>
+        <a href="#book" class="barber-book">Book Carlos</a>
+      </div>
+    </div>
+  </div>
+</section>
+
+<!-- CTA Strip -->
+<div class="cta-strip" id="book">
+  <div class="cta-text">READY FOR<br>YOUR BEST CUT?</div>
+  <a href="tel:+12125550192" class="cta-action">CALL TO BOOK</a>
+</div>
+
+<!-- Work Gallery -->
+<section class="work-gallery" id="work">
+  <div class="work-header">
+    <div class="reveal-left">
+      <p class="section-eyebrow">Portfolio</p>
+      <h2 class="section-title">OUR<br><span class="outline">WORK</span></h2>
+    </div>
+    <a href="#" class="btn-ghost" style="opacity:0.5">View Instagram →</a>
+  </div>
+  <div class="work-grid">
+    <div class="work-item reveal">
+      <img src="images/service 4.jpeg" alt="Barbershop work">
+    </div>
+    <div class="work-item reveal">
+      <img src="images/service 5.jpeg" alt="Cut detail">
+    </div>
+    <div class="work-item reveal">
+      <img src="images/services 1.jpg" alt="Beard trim">
+    </div>
+    <div class="work-item reveal">
+      <img src="images/services 2.jpg" alt="Barbershop interior">
+    </div>
+    <div class="work-item reveal">
+      <img src="images/services 3.jpg" alt="Tools">
+    </div>
+  </div>
+</section>
+
+<!-- Info / Hours -->
+<section class="info-section" id="info">
+  <div class="info-map">
+    <img src="https://images.unsplash.com/photo-1524661135-423995f22d0b?w=800&q=80" alt="Map">
+    <div class="info-map-overlay">
+      <p class="map-address">247 FULTON STREET</p>
+      <p class="map-sub">Brooklyn, NY 11201</p>
+    </div>
+  </div>
+  <div class="info-hours">
+    <p class="section-eyebrow" style="margin-bottom:32px">Opening Hours</p>
+    <div class="hours-row">
+      <span class="hours-day">Monday – Wednesday</span>
+      <span class="hours-time">9AM – 7PM</span>
+    </div>
+    <div class="hours-row">
+      <span class="hours-day">Thursday – Friday</span>
+      <span class="hours-time">9AM – 9PM</span>
+    </div>
+    <div class="hours-row">
+      <span class="hours-day">Saturday</span>
+      <span class="hours-time">8AM – 8PM</span>
+    </div>
+    <div class="hours-row">
+      <span class="hours-day">Sunday</span>
+      <span class="hours-closed">CLOSED</span>
+    </div>
+    <div style="margin-top:48px">
+      <p class="section-eyebrow" style="margin-bottom:12px">Call Us</p>
+      <p style="font-family:var(--display);font-size:1.8rem;letter-spacing:0.05em">+1 (718) 555-0192</p>
+    </div>
+  </div>
+</section>
+
+<!-- Footer -->
+<footer>
+  <div class="footer-logo">BLADE<span>HAUS</span></div>
+  <div class="footer-links">
+    <a href="#">Instagram</a>
+    <a href="#">TikTok</a>
+    <a href="#">Google</a>
+    <a href="#">Yelp</a>
+  </div>
+  <p class="footer-copy">© 2025 BladeHaus Barbershop. All rights reserved. Crafted with precision.</p>
+</footer>
+
+<script src="script.js">
+ 
+</script>
+</body>
+</html>
